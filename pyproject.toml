@@ -1,0 +1,15 @@
+[project]
+name = "letterboxd-tmdb-ai"
+version = "0.1.0"
+description = "Explainable AI movie recommendations from a Letterboxd export and TMDB metadata."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [
+  { name = "Paolo" }
+]
+keywords = ["ai", "recommender-system", "letterboxd", "tmdb", "movies"]
+dependencies = []
+
+[tool.uv]
+package = false
